@@ -1,5 +1,3 @@
-
-About · MD
 ---
 layout: about
 title: about
